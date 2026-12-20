@@ -1,0 +1,22 @@
+C:\Users\Desma\source\repos\CampusBrew\CampusBrew\obj\Debug\CampusBrew.csproj.AssemblyReference.cache
+C:\Users\Desma\source\repos\CampusBrew\CampusBrew\obj\Debug\CampusBrew.FrmOrder.resources
+C:\Users\Desma\source\repos\CampusBrew\CampusBrew\obj\Debug\CampusBrew.FrmReceipt.resources
+C:\Users\Desma\source\repos\CampusBrew\CampusBrew\obj\Debug\CampusBrew.Properties.Resources.resources
+C:\Users\Desma\source\repos\CampusBrew\CampusBrew\obj\Debug\CampusBrew.csproj.GenerateResource.cache
+C:\Users\Desma\source\repos\CampusBrew\CampusBrew\obj\Debug\CampusBrew.csproj.CoreCompileInputs.cache
+C:\Users\Desma\source\repos\CampusBrew\CampusBrew\bin\Debug\CampusBrew.exe.config
+C:\Users\Desma\source\repos\CampusBrew\CampusBrew\bin\Debug\CampusBrew.exe
+C:\Users\Desma\source\repos\CampusBrew\CampusBrew\bin\Debug\CampusBrew.pdb
+C:\Users\Desma\source\repos\CampusBrew\CampusBrew\obj\Debug\CampusBrew.exe
+C:\Users\Desma\source\repos\CampusBrew\CampusBrew\obj\Debug\CampusBrew.pdb
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\CampusBrew\CampusBrew\bin\Debug\CampusBrew.exe.config
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\CampusBrew\CampusBrew\bin\Debug\CampusBrew.exe
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\CampusBrew\CampusBrew\bin\Debug\CampusBrew.pdb
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\CampusBrew\CampusBrew\obj\Debug\CampusBrew.csproj.AssemblyReference.cache
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\CampusBrew\CampusBrew\obj\Debug\CampusBrew.FrmOrder.resources
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\CampusBrew\CampusBrew\obj\Debug\CampusBrew.FrmReceipt.resources
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\CampusBrew\CampusBrew\obj\Debug\CampusBrew.Properties.Resources.resources
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\CampusBrew\CampusBrew\obj\Debug\CampusBrew.csproj.GenerateResource.cache
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\CampusBrew\CampusBrew\obj\Debug\CampusBrew.csproj.CoreCompileInputs.cache
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\CampusBrew\CampusBrew\obj\Debug\CampusBrew.exe
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\CampusBrew\CampusBrew\obj\Debug\CampusBrew.pdb
