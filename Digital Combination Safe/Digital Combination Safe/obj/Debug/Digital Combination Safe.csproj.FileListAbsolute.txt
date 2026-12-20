@@ -1,0 +1,20 @@
+C:\Users\Desma\source\repos\Digital Combination Safe\Digital Combination Safe\bin\Debug\Digital Combination Safe.exe.config
+C:\Users\Desma\source\repos\Digital Combination Safe\Digital Combination Safe\bin\Debug\Digital Combination Safe.exe
+C:\Users\Desma\source\repos\Digital Combination Safe\Digital Combination Safe\bin\Debug\Digital Combination Safe.pdb
+C:\Users\Desma\source\repos\Digital Combination Safe\Digital Combination Safe\obj\Debug\Digital Combination Safe.csproj.AssemblyReference.cache
+C:\Users\Desma\source\repos\Digital Combination Safe\Digital Combination Safe\obj\Debug\Digital_Combination_Safe.Properties.Resources.resources
+C:\Users\Desma\source\repos\Digital Combination Safe\Digital Combination Safe\obj\Debug\Digital Combination Safe.csproj.GenerateResource.cache
+C:\Users\Desma\source\repos\Digital Combination Safe\Digital Combination Safe\obj\Debug\Digital Combination Safe.csproj.CoreCompileInputs.cache
+C:\Users\Desma\source\repos\Digital Combination Safe\Digital Combination Safe\obj\Debug\Digital Combination Safe.exe
+C:\Users\Desma\source\repos\Digital Combination Safe\Digital Combination Safe\obj\Debug\Digital Combination Safe.pdb
+C:\Users\Desma\source\repos\Digital Combination Safe\Digital Combination Safe\obj\Debug\Digital_Combination_Safe.DigitalCombinationSafe.resources
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Digital Combination Safe\Digital Combination Safe\bin\Debug\Digital Combination Safe.exe.config
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Digital Combination Safe\Digital Combination Safe\bin\Debug\Digital Combination Safe.exe
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Digital Combination Safe\Digital Combination Safe\bin\Debug\Digital Combination Safe.pdb
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Digital Combination Safe\Digital Combination Safe\obj\Debug\Digital Combination Safe.csproj.AssemblyReference.cache
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Digital Combination Safe\Digital Combination Safe\obj\Debug\Digital_Combination_Safe.DigitalCombinationSafe.resources
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Digital Combination Safe\Digital Combination Safe\obj\Debug\Digital_Combination_Safe.Properties.Resources.resources
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Digital Combination Safe\Digital Combination Safe\obj\Debug\Digital Combination Safe.csproj.GenerateResource.cache
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Digital Combination Safe\Digital Combination Safe\obj\Debug\Digital Combination Safe.csproj.CoreCompileInputs.cache
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Digital Combination Safe\Digital Combination Safe\obj\Debug\Digital Combination Safe.exe
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Digital Combination Safe\Digital Combination Safe\obj\Debug\Digital Combination Safe.pdb
