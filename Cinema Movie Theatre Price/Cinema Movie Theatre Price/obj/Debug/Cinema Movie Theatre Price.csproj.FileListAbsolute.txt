@@ -1,0 +1,20 @@
+C:\Users\Desma\source\repos\Cinema Movie Theatre Price\Cinema Movie Theatre Price\bin\Debug\Cinema Movie Theatre Price.exe.config
+C:\Users\Desma\source\repos\Cinema Movie Theatre Price\Cinema Movie Theatre Price\bin\Debug\Cinema Movie Theatre Price.exe
+C:\Users\Desma\source\repos\Cinema Movie Theatre Price\Cinema Movie Theatre Price\bin\Debug\Cinema Movie Theatre Price.pdb
+C:\Users\Desma\source\repos\Cinema Movie Theatre Price\Cinema Movie Theatre Price\obj\Debug\Cinema Movie Theatre Price.csproj.AssemblyReference.cache
+C:\Users\Desma\source\repos\Cinema Movie Theatre Price\Cinema Movie Theatre Price\obj\Debug\Cinema_Movie_Theatre_Price.Form1.resources
+C:\Users\Desma\source\repos\Cinema Movie Theatre Price\Cinema Movie Theatre Price\obj\Debug\Cinema_Movie_Theatre_Price.Properties.Resources.resources
+C:\Users\Desma\source\repos\Cinema Movie Theatre Price\Cinema Movie Theatre Price\obj\Debug\Cinema Movie Theatre Price.csproj.GenerateResource.cache
+C:\Users\Desma\source\repos\Cinema Movie Theatre Price\Cinema Movie Theatre Price\obj\Debug\Cinema Movie Theatre Price.csproj.CoreCompileInputs.cache
+C:\Users\Desma\source\repos\Cinema Movie Theatre Price\Cinema Movie Theatre Price\obj\Debug\Cinema Movie Theatre Price.exe
+C:\Users\Desma\source\repos\Cinema Movie Theatre Price\Cinema Movie Theatre Price\obj\Debug\Cinema Movie Theatre Price.pdb
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Cinema Movie Theatre Price\Cinema Movie Theatre Price\bin\Debug\Cinema Movie Theatre Price.exe.config
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Cinema Movie Theatre Price\Cinema Movie Theatre Price\bin\Debug\Cinema Movie Theatre Price.exe
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Cinema Movie Theatre Price\Cinema Movie Theatre Price\bin\Debug\Cinema Movie Theatre Price.pdb
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Cinema Movie Theatre Price\Cinema Movie Theatre Price\obj\Debug\Cinema Movie Theatre Price.csproj.AssemblyReference.cache
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Cinema Movie Theatre Price\Cinema Movie Theatre Price\obj\Debug\Cinema_Movie_Theatre_Price.Form1.resources
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Cinema Movie Theatre Price\Cinema Movie Theatre Price\obj\Debug\Cinema_Movie_Theatre_Price.Properties.Resources.resources
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Cinema Movie Theatre Price\Cinema Movie Theatre Price\obj\Debug\Cinema Movie Theatre Price.csproj.GenerateResource.cache
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Cinema Movie Theatre Price\Cinema Movie Theatre Price\obj\Debug\Cinema Movie Theatre Price.csproj.CoreCompileInputs.cache
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Cinema Movie Theatre Price\Cinema Movie Theatre Price\obj\Debug\Cinema Movie Theatre Price.exe
+C:\Users\Desma\OneDrive\Documents\2nd year\Second semester\Ifs222E\Assignments\Cinema Movie Theatre Price\Cinema Movie Theatre Price\obj\Debug\Cinema Movie Theatre Price.pdb
